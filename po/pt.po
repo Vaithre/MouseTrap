@@ -10,6 +10,9 @@ msgstr "Mantenha o cursor na tela atual"
 msgid "Lock cursor to screen"
 msgstr "Bloquear cursor na tela"
 
+msgid "Hold to pause"
+msgstr "Manter para pausar"
+
 msgid "Enable Mouse Trap to change its shortcut."
 msgstr "Ative o Mouse Trap para alterar o atalho."
 

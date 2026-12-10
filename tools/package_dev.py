@@ -59,11 +59,13 @@ def main():
         update_text(staging / 'contents/ui/main.qml', [
             ('pluginId: "mouse-trap"', 'pluginId: "mouse-trap-dev"', 1),
             ('name: "mouse-trap-toggle"', 'name: "mouse-trap-dev-toggle"', 1),
-            ('settingsFile: "mouse-traprc"', 'settingsFile: "mouse-trap-devrc"', 1),
-            ('text: root.shortcutLabel()', 'text: root.shortcutLabel() + " (Dev)"', 1),
+            ('holdActionName: "mouse-trap-hold"', 'holdActionName: "mouse-trap-dev-hold"', 1),
+            ('settingsFile: "mouse-traprc"', 'settingsFile: "mouse-trap-devrc"', 2),
+            ('labelSuffix: ""', 'labelSuffix: " (Dev)"', 1),
         ])
         update_text(staging / 'contents/ui/ShortcutEditor.qml', [
-            ('actionName: "mouse-trap-toggle"', 'actionName: "mouse-trap-dev-toggle"', 1),
+            ('toggleActionName: "mouse-trap-toggle"', 'toggleActionName: "mouse-trap-dev-toggle"', 1),
+            ('holdActionName: "mouse-trap-hold"', 'holdActionName: "mouse-trap-dev-hold"', 1),
             ('translationDomain: "mouse-trap-config"', 'translationDomain: "mouse-trap-dev-config"', 1),
         ])
         update_text(staging / 'contents/ui/ProjectLinks.qml', [

@@ -14,6 +14,7 @@ Item {
     required property string text
     required property string settingsFile
     property string defaultSequence: "Ctrl+Shift+L"
+    property string backupKey: "shortcutKeys"
     readonly property list<string> actionId: ["kwin", name, "KWin", text]
     property list<int> restoredKeys: []
     property var handler: null
@@ -42,7 +43,7 @@ Item {
 
     function savedKeys() {
         try {
-            const keys = JSON.parse(backup.value("shortcutKeys", ""));
+            const keys = JSON.parse(backup.value(manager.backupKey, ""));
             if (!Array.isArray(keys)) return null;
             for (let i = 0; i < keys.length; ++i) {
                 if (!Number.isInteger(keys[i]) || keys[i] <= 0) return null;
@@ -110,8 +111,8 @@ Item {
             const expected = Array.from(restoredKeys).sort(function(a, b) { return a - b; });
             if (serialized !== JSON.stringify(expected)) return;
         }
-        if (backup.value("shortcutKeys", "") !== serialized) {
-            backup.setValue("shortcutKeys", serialized);
+        if (backup.value(manager.backupKey, "") !== serialized) {
+            backup.setValue(manager.backupKey, serialized);
             backup.sync();
         }
         canCleanUp = true;
