@@ -31,11 +31,14 @@ Alternatively, run `kpackagetool6 --type=KWin/Script -i mouse-trap-[VERSION].kwi
 2. Press **Ctrl+Shift+L** to confine the mouse to the current monitor.
 3. Press **Ctrl+Shift+L** again to release it.
 
+### Hold to pause
+
+You can also assign a key to the *“Hold to pause”* shortcut in the Mouse Trap settings, or to the *“Hold to pause Mouse Trap”* action in *System Settings > Keyboard > Shortcuts > KWin*. While you hold it down, the cursor can move freely between screens. When you let go, the cursor is confined again to the screen it is on. **It has no default shortcut**, so pick a key you don’t use for anything else!
+
+
 ## Known issues
 
-* The confinement isn’t **strict**. Very fast movements may let the cursor briefly slip onto another monitor. In practice, though, this doesn’t cause any problems.
 * If the cursor body is on one screen while its sprite is on the other, most of the cursor may be rendered on a monitor where it isn’t actually located. This is purely visual, the pointer remains on the confined side. It’s unavoidable, and also happens with cursor limiters on other operating systems.
-* I only have two monitors, so it’s only been tested with two! If it works for you with more than two monitors, please let me know.
 
 ## Contributing
 

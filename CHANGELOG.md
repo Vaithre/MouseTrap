@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0]
+
+### Added
+
+- Added a "Hold to pause Mouse Trap" action that lets the cursor move freely while its shortcut is held down. (thanks denzelss2007-boop for the idea!)
+- Added the new shortcut to the settings menu.
+
 ## [1.2.1] - 2026-11-10
 
 ### Changed
