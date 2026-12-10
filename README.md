@@ -20,6 +20,9 @@ And finally, it’s just a KWin script, so it’s extremely lightweight.
 
 Go to **System Settings > Window Management > KWin Scripts**, select **Get New...**, and search for *“Mouse Trap”*. It should appear in the official KDE list. You can also download `mouse-trap-[VERSION].kwinscript` from **Releases** and install it via **System Settings > Window Management > KWin Scripts > Install from File...**. Then just enable the script.
 
+> [!NOTE]
+> After updating, log out and back in so KWin loads the new version.
+
 Alternatively, run `kpackagetool6 --type=KWin/Script -i mouse-trap-[VERSION].kwinscript` from the directory where you downloaded it. Replace `[VERSION]` with the version shown on the release.
 
 > [!TIP]
